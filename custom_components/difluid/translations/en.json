@@ -1,0 +1,52 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "description": "Choose a DiFluid device. Switch it on first so it shows up.",
+        "data": { "address": "Device" }
+      },
+      "bluetooth_confirm": {
+        "description": "Set up {name}?"
+      }
+    },
+    "abort": {
+      "already_configured": "This device is already set up.",
+      "no_devices_found": "No DiFluid devices found. Switch the device on and keep it near a Bluetooth adapter or proxy.",
+      "not_supported": "This device is not supported."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "tds": { "name": "TDS" },
+      "refractive_index": { "name": "Refractive index" },
+      "prism_temperature": { "name": "Prism temperature" },
+      "sample_temperature": { "name": "Sample temperature" },
+      "test_status": { "name": "Test status" },
+      "weight": { "name": "Weight" },
+      "flow_rate": { "name": "Flow rate" },
+      "timer": { "name": "Timer" },
+      "brew_state": { "name": "Brew recording" },
+      "battery": { "name": "Battery" },
+      "scale_status": { "name": "Scale status" },
+      "last_brew_weight": { "name": "Last brew weight" },
+      "last_brew_duration": { "name": "Last brew duration" },
+      "last_brew_extraction_yield": { "name": "Last brew extraction yield" }
+    },
+    "button": {
+      "single_test": { "name": "Single test" },
+      "average_test": { "name": "Average test" },
+      "calibrate": { "name": "Calibrate (zero with distilled water)" },
+      "tare": { "name": "Tare" },
+      "timer_start": { "name": "Start timer" },
+      "timer_stop": { "name": "Stop timer" }
+    },
+    "number": {
+      "average_count": { "name": "Average test count" },
+      "dose": { "name": "Coffee dose" }
+    },
+    "image": {
+      "flow_graph": { "name": "Last brew flow graph" }
+    }
+  }
+}
